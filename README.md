@@ -1,5 +1,7 @@
 # snapshot-store
 
+> **Archived on 2026-12-09.** This code moved into [llm-bridge-server](https://github.com/kayushkin/llm-bridge-server) on 2026-12-02 and lives at [`internal/sessions/snapshots`](https://github.com/kayushkin/llm-bridge-server/tree/main/internal/sessions/snapshots). Make changes there; this repository is read-only.
+
 Point-in-time file snapshot store for the [llm-bridge](https://github.com/kayushkin/llm-bridge) ecosystem.
 
 Captures file contents before and after tool calls (e.g. Claude Code `Edit`/`Write`) so the UI can render before/after diffs. Metadata lives in SQLite; raw content is stored as content-addressed blobs in a bare git repo, which handles compression and dedup for free.
